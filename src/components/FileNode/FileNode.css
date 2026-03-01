@@ -1,0 +1,9 @@
+.fileNode {
+  font-size: 18px;
+  margin: 4px 0;
+}
+
+.children-container {
+  margin-left: 20px;
+  border-left: 1px dashed #ccc;
+}

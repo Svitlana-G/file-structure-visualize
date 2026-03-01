@@ -1,5 +1,6 @@
 import "./App.css";
 import { useState, useEffect } from "react";
+import FileNode from "./components/FileNode/FileNode";
 
 function App() {
   const [data, setData] = useState(null);
@@ -15,8 +16,10 @@ function App() {
 
   return (
     <div>
-      <h1>Raw Data Check</h1>
-      <pre>{JSON.stringify(data, null, 2)}</pre>
+      <h1>File Explorer</h1>
+      {Object.entries(data.root).map(([name, node]) => (
+        <FileNode key={name} name={name} node={node} />
+      ))}
     </div>
   );
 }
