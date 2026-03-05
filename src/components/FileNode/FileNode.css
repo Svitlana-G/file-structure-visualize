@@ -1,0 +1,13 @@
+.file-node {
+  font-size: 18px;
+  margin: 4px 0;
+}
+
+.node-name {
+  margin-left: 5px;
+}
+
+.children-container {
+  margin-left: 20px;
+  border-left: 1px dashed #ccc;
+}
